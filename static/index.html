@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Item Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Item Management System</h1>
+            <p>Manage your items with Rust and SQLite</p>
+        </header>
+
+        <!-- Add Item Section -->
+
+        <section class="form-section">
+
+            <h2>Add New Item</h2>
+
+            <form id="itemForm">
+
+                <div class="form-group">
+
+                    <label for="name">Item Name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter item name"
+                        required
+                    >
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="description">Description</label>
+
+                    <textarea
+                        id="description"
+                        placeholder="Enter item description"
+                    ></textarea>
+
+                </div>
+
+                <button type="submit">
+                    Add Item
+                </button>
+
+            </form>
+
+            <p id="message"></p>
+
+        </section>
+
+
+        <!-- Display Items Section -->
+
+        <section class="items-section">
+
+            <h2>Your Items</h2>
+
+            <div id="itemsList">
+
+                <p>Loading items...</p>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
